@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Puff</string>
+    <string name="service_label">Puff – Reel Counter</string>
+    <string name="service_desc">Puff counts the Reels and Shorts you watch in the apps you choose and shows a tiny cloud at the top of your screen. It reads the text on the screen only to tell funny reels from useful ones. Nothing is sent anywhere – everything stays on your phone.</string>
+</resources>
